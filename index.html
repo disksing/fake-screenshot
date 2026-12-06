@@ -21,6 +21,7 @@
                 <select id="image-select" class="w-full p-2 border rounded mb-4">
                     <option value="郭德纲.jpg">郭德纲</option>
                     <option value="邓煜.jpg">邓煜</option>
+                    <option value="黄仁勋.jpg" selected>黄仁勋</option>
                     <option value="刘能.jpg">刘能</option>
                     <option value="鲁迅.jpg">鲁迅</option>
                     <option value="罗永浩.jpg">罗永浩</option>
@@ -99,7 +100,6 @@
                 image.src = 'heros/' + imageSelect.value;
             });
 
-            imageSelect.selectedIndex = Math.floor(Math.random() * imageSelect.options.length);
             imageSelect.dispatchEvent(new Event('change'));
 
             imageUpload.addEventListener('change', () => {
